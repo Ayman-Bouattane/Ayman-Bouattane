@@ -14,9 +14,10 @@ I build data platforms end to end: pulling raw data from APIs and satellites, mo
  
 ### What I've been building
  
-- **Climate-Battery** (HCP, 2026). A PostgreSQL/PostGIS warehouse joining Morocco's 2014 & 2024 censuses with 76 years of climate, air-quality, land-cover and vegetation data for all **1,628 administrative units** of the country, guarded by **103 automated SQL quality checks** (20/20 injected faults caught). → [write-up](https://github.com/Ayman-Bouattane/climate-battery)
-- **Distributed weather pipeline.** Kafka → HDFS → MapReduce over **1.8M+ NOAA records**, with chained YARN jobs for station stats, seasonal trends and anomaly detection. → [repo](https://github.com/Ayman-Bouattane/weather-analytics-pipeline)
+- **Climate-Battery** (HCP, 2026). A PostgreSQL/PostGIS warehouse joining Morocco's 2014 & 2024 censuses with 76 years of climate, air-quality, land-cover and vegetation data for all **1,628 administrative units** of the country, guarded by **105 automated SQL quality checks**, tested by fault injection. → [write-up](https://github.com/Ayman-Bouattane/climate-battery)
+- **Distributed weather pipeline.** Kafka → HDFS → MapReduce over **1.38M NOAA records** from 471 stations, with chained YARN jobs for station stats, seasonal trends and anomaly detection. → [repo](https://github.com/Ayman-Bouattane/weather-analytics-pipeline)
 - **Flood susceptibility mapping, Tangier.** Unsupervised clustering (K-Means + GMM) of **1.2M pixels** pulled from Google Earth Engine. → [repo](https://github.com/Ayman-Bouattane/flood-susceptibility-tangier)
+- **PPE detection.** An object detector written from scratch on MobileNetV2 (feature pyramid, task-aligned assignment, CIoU loss): **0.68 mAP@50** on a leak-free test split, against 0.60 for a fine-tuned YOLO11n. → [repo](https://github.com/Ayman-Bouattane/ppe-detection)
 - **UCL player analytics.** An ETL into a SQLite warehouse, plus K-Means player archetypes and a dashboard. → [repo](https://github.com/Ayman-Bouattane/ucl-player-analytics)
  
 ### Toolbox
