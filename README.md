@@ -18,7 +18,7 @@ I build data platforms end to end: pulling raw data from APIs and satellites, mo
 - **Distributed weather pipeline.** Kafka → HDFS → MapReduce over **1.38M NOAA records** from 471 stations, with chained YARN jobs for station stats, seasonal trends and anomaly detection. → [repo](https://github.com/Ayman-Bouattane/weather-analytics-pipeline)
 - **Flood susceptibility mapping, Tangier.** Unsupervised clustering (K-Means + GMM) of **1.2M pixels** pulled from Google Earth Engine. → [repo](https://github.com/Ayman-Bouattane/flood-susceptibility-tangier)
 - **PPE detection.** An object detector written from scratch on MobileNetV2 (feature pyramid, task-aligned assignment, CIoU loss): **0.68 mAP@50** on a leak-free test split, against 0.60 for a fine-tuned YOLO11n. → [repo](https://github.com/Ayman-Bouattane/ppe-detection)
-- **UCL player analytics.** An ETL into a SQLite warehouse, plus K-Means player archetypes and a dashboard. → [repo](https://github.com/Ayman-Bouattane/ucl-player-analytics)
+- **UCL 2024/25 lakehouse.** A medallion lakehouse (Airflow, dbt, DuckDB and Databricks) with a Dixon-Coles tournament simulator and an xG model tracked in MLflow, served in Superset dashboards. The xG model predicts **574.5 xG for 587 goals** on 4,571 UCL shots. → [repo](https://github.com/Ayman-Bouattane/ucl-lakehouse)
  
 ### Toolbox
  
