@@ -14,25 +14,26 @@ I build data platforms end to end: pulling raw data from APIs and satellites, mo
  
 ### What I've been building
  
+- **UCL 2024/25 lakehouse.** A medallion lakehouse (Airflow, dbt, DuckDB and Databricks) with a Dixon-Coles tournament simulator and an xG model tracked in MLflow, served in Superset dashboards. The xG model predicts **574.5 xG for 587 goals** on 4,571 UCL shots. → [repo](https://github.com/Ayman-Bouattane/ucl-lakehouse)
 - **Climate-Battery** (HCP, 2026). A PostgreSQL/PostGIS warehouse joining Morocco's 2014 & 2024 censuses with 76 years of climate, air-quality, land-cover and vegetation data for all **1,628 administrative units** of the country, guarded by **105 automated SQL quality checks**, tested by fault injection. → [write-up](https://github.com/Ayman-Bouattane/climate-battery)
 - **Distributed weather pipeline.** Kafka → HDFS → MapReduce over **1.38M NOAA records** from 471 stations, with chained YARN jobs for station stats, seasonal trends and anomaly detection. → [repo](https://github.com/Ayman-Bouattane/weather-analytics-pipeline)
 - **Flood susceptibility mapping, Tangier.** Unsupervised clustering (K-Means + GMM) of **1.2M pixels** pulled from Google Earth Engine. → [repo](https://github.com/Ayman-Bouattane/flood-susceptibility-tangier)
 - **PPE detection.** An object detector written from scratch on MobileNetV2 (feature pyramid, task-aligned assignment, CIoU loss): **0.68 mAP@50** on a leak-free test split, against 0.60 for a fine-tuned YOLO11n. → [repo](https://github.com/Ayman-Bouattane/ppe-detection)
-- **UCL 2024/25 lakehouse.** A medallion lakehouse (Airflow, dbt, DuckDB and Databricks) with a Dixon-Coles tournament simulator and an xG model tracked in MLflow, served in Superset dashboards. The xG model predicts **574.5 xG for 587 goals** on 4,571 UCL shots. → [repo](https://github.com/Ayman-Bouattane/ucl-lakehouse)
  
 ### Toolbox
  
 | | |
 |---|---|
-| **Data engineering** | Python · SQL · PostgreSQL/PostGIS · Kafka · Hadoop (HDFS, MapReduce, YARN) · Airflow · dbt · Snowflake · Docker |
-| **Data science** | pandas · SciPy · scikit-learn · TensorFlow/Keras · Hugging Face · statistical testing & trend analysis |
+| **Data engineering** | Python · SQL · Spark · Kafka · Hadoop (HDFS, MapReduce, YARN) · Airflow · dbt · Databricks · DuckDB · PostgreSQL/PostGIS · Docker · GitHub Actions |
+| **Data science** | pandas · SciPy · scikit-learn · PyTorch · TensorFlow/Keras · Hugging Face · MLflow · statistical testing & trend analysis |
+| **Analytics & BI** | Superset · Power BI · Odoo · UiPath |
 | **Geospatial** | Google Earth Engine · GeoPandas · xarray/NetCDF · QGIS · zonal statistics |
-| **Graph & other DBs** | Neo4j (Certified Professional, GDS) · MongoDB · SQLite |
+| **NoSQL** | Neo4j (Certified Professional, GDS) · Cassandra · HBase · MongoDB |
 | **Infra** | Linux · AWS · Azure · OpenStack · VMware/Proxmox · CCNA |
  
 ### Right now
  
 - 🎓 Final year at EIDIA (UEMF), graduating 2027
-- 🔎 Open to **PFE internships starting 2027**, in Morocco or remote
+- 🔎 Open to a **5-month PFE internship from February 2027**, in Morocco, abroad or remote
 - 🗣️ Arabic · French · English
  
