@@ -29,7 +29,7 @@ I build data platforms end to end: pulling raw data from APIs and satellites, mo
 | **Analytics & BI** | Superset · Power BI · Odoo · UiPath |
 | **Geospatial** | Google Earth Engine · GeoPandas · xarray/NetCDF · QGIS · zonal statistics |
 | **NoSQL** | Neo4j (Certified Professional, GDS) · Cassandra · HBase · MongoDB |
-| **Infra** | Linux · AWS · Azure · OpenStack · VMware/Proxmox · CCNA |
+| **Infra** | Linux · AWS · Azure · OpenStack · VMware/Proxmox · Cisco CCNAv7: Introduction to Networks |
  
 ### Right now
  
