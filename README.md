@@ -34,6 +34,6 @@ I build data platforms end to end: pulling raw data from APIs and satellites, mo
 ### Right now
  
 - 🎓 Final year at EIDIA (UEMF), graduating 2027
-- 🔎 Open to a **5-month PFE internship from February 2027**, in Morocco, abroad or remote
+- 🔎 Open to a **6-month PFE internship from February 2027**, in Morocco, abroad or remote
 - 🗣️ Arabic · French · English
  
